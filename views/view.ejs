@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+        body { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(rgba(0,56,147,0.9), rgba(211,47,47,0.9)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23003593" width="1200" height="600"/><text x="600" y="300" font-size="100" fill="white" text-anchor="middle" dy=".3em">Nepal Cricket</text></svg>');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="rgba(255,255,255,0.1)"/></svg>') repeat;
+        }
+        .hero h1 { font-size: 4rem; font-weight: 700; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.3rem; font-weight: 300; }
+        
+        /* STATS SECTION */
+        .stats { background: white; padding: 60px 0; }
+        .stat-card { text-align: center; padding: 20px; }
+        .stat-number { font-size: 3rem; font-weight: 700; color: #003893; }
+        
+        /* PLAYERS SECTION */
+        .players-section { padding: 80px 0; background: #f8f9fa; }
+        .players-section h2 { text-align: center; color: #003893; margin-bottom: 50px; font-size: 2.5rem; }
+        .player-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 5px solid #d32f2f;
+            position: relative;
+            overflow: hidden;
+        }
+        .player-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #003893, #d32f2f);
+        }
+        .player-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .captain .player-name { color: #d32f2f; font-weight: 700; }
+        .player-name { 
+            font-size: 1.4rem; 
+            font-weight: 600; 
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+        .player-name-link {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        .player-name-link:hover {
+            color: #d32f2f !important;
+            text-decoration: none;
+        }
+        .player-role { color: #666; font-size: 0.95rem; margin-bottom: 15px; }
+        .player-notes { color: #333; line-height: 1.6; }
+        .role-icon { color: #003893; margin-right: 8px; }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .player-card { margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <h1><i class="fas fa-cricket"></i> <%= title %></h1>
+            <p class="lead">🏔️ Pride of the Himalayas | ICC Associate Member</p>
+        </div>
+    </section>
+
+    <!-- TEAM STATS -->
+    <section class="stats">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-number">17th</div>
+                        <div>ODI Ranking</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-number">18th</div>
+                        <div>T20I Ranking</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-card">
+                        <div class="stat-number">2025</div>
+                        <div>Beat West Indies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PLAYERS -->
+    <section class="players-section">
+        <div class="container">
+            <h2 class="mb-5"><i class="fas fa-users"></i> 15-Member Squad for T20 World Cup Qualifier 2025</h2>
+            <div class="row">
+                <% squad.forEach(function(player) { %>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="player-card <%= player.notes.includes('Captain') ? 'captain' : '' %>">
+                            <% if (player.link) { %>
+                                <a href="<%= player.link %>" class="player-name-link" target="_blank">
+                                    <div class="player-name">
+                                        <% if (player.notes.includes('Captain')) { %>
+                                            <i class="fas fa-crown" style="color: gold; margin-right: 8px;"></i>
+                                        <% } %>
+                                        <%= player.name %>
+                                    </div>
+                                </a>
+                            <% } else { %>
+                                <div class="player-name">
+                                    <% if (player.notes.includes('Captain')) { %>
+                                        <i class="fas fa-crown" style="color: gold; margin-right: 8px;"></i>
+                                    <% } %>
+                                    <%= player.name %>
+                                </div>
+                            <% } %>
+                            
+                            <div class="player-role">
+                                <i class="fas fa-user <%= player.role.includes('Batsman') ? 'fa-baseball-bat-ball' : player.role.includes('Bowler') ? 'fa-bowling-ball' : 'fa-handshake' %> role-icon"></i>
+                                <%= player.role %>
+                            </div>
+                            <div class="player-notes">
+                                <%= player.notes %>
+                            </div>
+                        </div>
+                    </div>
+                <% }); %>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p><i class="fas fa-flag"></i> Data from Cricket Association of Nepal | October 2025</p>
+            <p><a href="https://cricketnepal.org.np/" class="text-warning">Visit CAN Official Site</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

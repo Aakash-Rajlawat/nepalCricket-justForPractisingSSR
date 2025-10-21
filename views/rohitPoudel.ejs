@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Paudel - Nepal Captain</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+        body { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,56,147,0.95), rgba(211,47,47,0.95));
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+        .captain-crown { font-size: 3rem; color: gold; animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        .hero h1 { font-size: 3.5rem; font-weight: 700; margin: 20px 0; }
+        
+        /* PROFILE CARD */
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            border-top: 5px solid #d32f2f;
+        }
+        .profile-img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #003893; }
+        
+        /* STATS */
+        .stats-grid { background: #f8f9fa; padding: 50px 0; }
+        .stat-box {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        .stat-box:hover { transform: translateY(-5px); }
+        .stat-number { font-size: 2.5rem; font-weight: 700; color: #003893; }
+        
+        /* ACHIEVEMENTS */
+        .achievements { padding: 60px 0; background: white; }
+        .achievement-item {
+            background: linear-gradient(135deg, #003893, #d32f2f);
+            color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .achievement-item:hover { transform: translateX(10px); }
+        
+        /* BIO */
+        .bio-section { padding: 60px 0; background: #f8f9fa; }
+        .bio-text { font-size: 1.1rem; line-height: 1.8; color: #333; }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .profile-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-3 text-center">
+                    <div class="captain-crown"><i class="fas fa-crown"></i></div>
+                </div>
+                <div class="col-md-9">
+                    <h1>Rohit Paudel</h1>
+                    <h3 class="mb-0"><i class="fas fa-bat"></i> Batsman (Captain)</h3>
+                    <p class="lead">Nepal's Youngest ODI Captain | Pride of Pokhara</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="container">
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Rohit-Paudel-Pic.jpg" alt="Rohit Paudel" class="profile-img mb-3">
+                <a href="https://www.espncricinfo.com/player/rohit-paudel-1193842" target="_blank" class="btn btn-primary btn-lg">
+                    <i class="fab fa-espncricinfo"></i> View Full Stats
+                </a>
+            </div>
+            <div class="col-md-8">
+                <div class="profile-card">
+                    <h3><i class="fas fa-info-circle"></i> Player Profile</h3>
+                    <div class="row mt-4">
+                        <div class="col-6"><strong>Age:</strong> 27</div>
+                        <div class="col-6"><strong>DOB:</strong> September 2, 1997</div>
+                        <div class="col-6"><strong>Batting:</strong> Right-handed</div>
+                        <div class="col-6"><strong>Bowling:</strong> Off-break</div>
+                        <div class="col-6"><strong>Teams:</strong> Nepal (2016-present)</div>
+                        <div class="col-6"><strong>Debut:</strong> ODI: Feb 2018 vs Netherlands</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: #003893;"><i class="fas fa-chart-bar"></i> Batting Statistics</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">52</div>
+                        <div class="text-muted">ODI Matches</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">1458</div>
+                        <div class="text-muted">ODI Runs</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <div class="stat-number">34.71</div>
+                        <div class="text-muted">ODI Average</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <div class="stat-number">126</div>
+                        <div class="text-muted">Highest Score</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <div class="stat-number">2</div>
+                        <div class="text-muted">Centuries</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">59</div>
+                        <div class="text-muted">T20I Matches</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">1245</div>
+                        <div class="text-muted">T20I Runs</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="achievements">
+        <div class="container">
+            <h2 class="text-center mb-5 text-white"><i class="fas fa-trophy"></i> Major Achievements</h2>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> Nepal's ODI Captain (2022-present)</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> First Nepali to score ODI century (2023 vs PNG)</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> ICC Associate Player of the Month (May 2024)</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> Led Nepal to T20I series win vs West Indies (2025)</div>
+        </div>
+    </section>
+
+    <!-- BIO -->
+    <section class="bio-section">
+        <div class="container">
+            <div class="profile-card">
+                <h2 class="text-center mb-4" style="color: #003893;"><i class="fas fa-quote-left"></i> Biography</h2>
+                <div class="bio-text text-center">
+                    Rohit Paudel, born September 2, 1997, is the youngest captain in Nepal cricket history. Known for his elegant strokeplay and cool-headed leadership, he became Nepal's ODI captain at age 24. His 126 vs PNG in 2023 made him Nepal's first ODI centurion.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p><i class="fas fa-cricket"></i> Nepal Cricket | Data as of October 2025</p>
+            <p><a href="/cricket/nepal-cricket" class="text-warning">← Back to Nepal Squad</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

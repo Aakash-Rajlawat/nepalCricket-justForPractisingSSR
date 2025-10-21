@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandeep Lamichhane - Nepal Leg-Spinner</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { font-family: 'Poppins', sans-serif; }
+        body { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,56,147,0.95), rgba(211,47,47,0.95));
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+        .spinner-icon { font-size: 3rem; color: #ffd700; animation: spin 2s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .hero h1 { font-size: 3.5rem; font-weight: 700; margin: 20px 0; }
+        
+        /* PROFILE CARD */
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            border-top: 5px solid #d32f2f;
+        }
+        .profile-img { width: 150px; height: 150px; border-radius: 50%; border: 5px solid #003893; }
+        
+        /* STATS */
+        .stats-grid { background: #f8f9fa; padding: 50px 0; }
+        .stat-box {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        .stat-box:hover { transform: translateY(-5px); }
+        .stat-number { font-size: 2.5rem; font-weight: 700; color: #003893; }
+        
+        /* ACHIEVEMENTS */
+        .achievements { padding: 60px 0; background: white; }
+        .achievement-item {
+            background: linear-gradient(135deg, #003893, #d32f2f);
+            color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .achievement-item:hover { transform: translateX(10px); }
+        
+        /* BIO */
+        .bio-section { padding: 60px 0; background: #f8f9fa; }
+        .bio-text { font-size: 1.1rem; line-height: 1.8; color: #333; }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .profile-card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-3 text-center">
+                    <div class="spinner-icon"><i class="fas fa-bowling-ball"></i></div>
+                </div>
+                <div class="col-md-9">
+                    <h1>Sandeep Lamichhane</h1>
+                    <h3 class="mb-0"><i class="fas fa-bowling-ball"></i> Bowler (Leg-Spin)</h3>
+                    <p class="lead">Nepal's Wrist-Spin Wizard | Global T20 Star</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFILE -->
+    <section class="container">
+        <div class="row">
+            <div class="col-md-4 text-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmkohkCTq6ER4pFe_9VN_dIHlR4yBzs5I8CA&s" alt="Sandeep Lamichhane" class="profile-img mb-3">
+                <a href="https://www.espncricinfo.com/cricketers/sandeep-lamichhane-960361" target="_blank" class="btn btn-primary btn-lg">
+                    <i class="fab fa-espncricinfo"></i> View Full Stats
+                </a>
+            </div>
+            <div class="col-md-8">
+                <div class="profile-card">
+                    <h3><i class="fas fa-info-circle"></i> Player Profile</h3>
+                    <div class="row mt-4">
+                        <div class="col-6"><strong>Age:</strong> 25</div>
+                        <div class="col-6"><strong>DOB:</strong> August 2, 2000</div>
+                        <div class="col-6"><strong>Batting:</strong> Right-handed</div>
+                        <div class="col-6"><strong>Bowling:</strong> Leg-break googly</div>
+                        <div class="col-6"><strong>Teams:</strong> Nepal (2016-present)</div>
+                        <div class="col-6"><strong>Debut:</strong> ODI: Aug 2018 vs Netherlands | T20I: Dec 2017 vs West Indies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-grid">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: #003893;"><i class="fas fa-chart-bar"></i> Bowling Statistics</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">52</div>
+                        <div class="text-muted">ODI Matches</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">93</div>
+                        <div class="text-muted">T20I Wickets</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <div class="stat-number">12.84</div>
+                        <div class="text-muted">T20I Average</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <div class="stat-number">6.04</div>
+                        <div class="text-muted">T20I Economy</div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-box">
+                        <div class="stat-number">4/11</div>
+                        <div class="text-muted">Best T20I Figures</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">58th</div>
+                        <div class="text-muted">ICC ODI Bowling Rank</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="stat-box">
+                        <div class="stat-number">87th</div>
+                        <div class="text-muted">ICC T20 Bowling Rank</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="achievements">
+        <div class="container">
+            <h2 class="text-center mb-5 text-white"><i class="fas fa-trophy"></i> Major Achievements</h2>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> First Nepali in IPL (2018, Delhi Capitals)</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> First Nepal player in CPL (2018, St Kitts & Nevis Patriots)</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> Player of the Tournament, ICC World Cricket League Division Two (2018)</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> 14 wickets in U-19 World Cup 2016, including 5-for vs Ireland</div>
+            <div class="achievement-item"><i class="fas fa-star me-3"></i> Cleared by ICC for T20 World Cup 2024</div>
+        </div>
+    </section>
+
+    <!-- BIO -->
+    <section class="bio-section">
+        <div class="container">
+            <div class="profile-card">
+                <h2 class="text-center mb-4" style="color: #003893;"><i class="fas fa-quote-left"></i> Biography</h2>
+                <div class="bio-text text-center">
+                    Sandeep Lamichhane, born August 2, 2000, in Syangja, Nepal, is a leg-spin maestro who has put Nepal on the global cricket map. Discovered at 14 by coach Pubudu Dassanayake, he took a hat-trick in his U-19 debut and became Nepal's leading wicket-taker at the 2016 U-19 World Cup. At 17, he made T20I debut for World XI vs West Indies and became the first Nepali in IPL and CPL. Known for his googly and accuracy, Lamichhane overcame legal challenges to return stronger, featuring in T20 World Cup 2024 and inspiring a generation.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <p><i class="fas fa-cricket"></i> Nepal Cricket | Data as of October 2025</p>
+            <p><a href="/cricket/nepal-cricket" class="text-warning">← Back to Nepal Squad</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
